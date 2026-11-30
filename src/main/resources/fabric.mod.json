@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "routerecorder",
+  "version": "1.0.0",
+  "name": "Route Recorder",
+  "description": "Client-side 3D route recorder and path renderer.",
+  "authors": ["Fezz"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.fezz.routerecorder.client.RouteRecorderClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
